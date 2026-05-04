@@ -167,22 +167,6 @@ This project builds muscle memory for:
 
 ---
 
-## 👤 Author
-
-**Hussien Kofi**  
-Aspiring Cybersecurity Analyst  
-📧 [Email](mailto:Hussienkofi@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/hussien-kofi-99a012330/)  
-💻 [GitHub](https://github.com/Hussien-K11)
-
----
-
-## 🧭 Final Reflection
-
-This project wasn’t just about writing a script, it was about learning how to think like an analyst. I translated raw logs into actionable intelligence, practiced detection logic, and took a step closer to real-world SOC workflows.
-
----
-
 ## ✅ TL;DR
 
 - **Language:** Python 3.11  
